@@ -62,7 +62,3 @@ OpenAI não encosta em código.
 Coloquei três limites: no máximo 5 iterações, um tempo máximo por pergunta, e um
 log que registra qual usuário chamou qual ferramenta em qual sessão. O log existe
 para o caso de precisar entender depois o que aconteceu.
-
-
-
-## Por que não usei fila
